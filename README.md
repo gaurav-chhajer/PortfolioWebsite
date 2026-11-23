@@ -10,7 +10,7 @@ A static site with no build step: plain HTML, CSS and JavaScript, with GSAP, Scr
 2. **Contact form (optional).** In `js/config.js` set `formKey` to a free key from https://web3forms.com. With a key the form sends the message itself and the button reads "Send message". Without one, the form opens a pre-filled email draft and the button reads "Open email draft".
 3. **Optional links.** In `js/config.js`, `live.translator` adds a "Live app" button to the Azure Media Translator card, and `paper` links the research paper. Leave `""` to hide them.
 
-The two live apps (StudentConnect, Emotion Journal) are already set in `js/config.js`. Open both after deploying and check they respond.
+The two live apps (Jobspresso, Emotion Journal) are already set in `js/config.js`. Open both after deploying and check they respond.
 
 ## Everything you will edit
 

@@ -193,7 +193,7 @@
         <ol class="rules" id="rules">
           <li class="rule">
             <h3 class="rule__t">A failed fetch never closes live jobs.</h3>
-            <p class="rule__d">StudentConnect keeps complete snapshots separate from partial feeds, so one broken career page can't empty the catalog.</p>
+            <p class="rule__d">Jobspresso keeps complete snapshots separate from partial feeds, so one broken career page can't empty the catalog.</p>
           </li>
           <li class="rule">
             <h3 class="rule__t">Raw ML output becomes structured data first.</h3>
@@ -201,7 +201,7 @@
           </li>
           <li class="rule">
             <h3 class="rule__t">A sync never overwrites hosted data.</h3>
-            <p class="rule__d">StudentConnect's local worker sends job observations to the hosted site additively. Scores are computed from hosted profiles, and every write is validated against current company and user state.</p>
+            <p class="rule__d">Jobspresso's local worker sends job observations to the hosted site additively. Scores are computed from hosted profiles, and every write is validated against current company and user state.</p>
           </li>
           <li class="rule">
             <h3 class="rule__t">An email send is reconciled, not guessed.</h3>
@@ -222,11 +222,11 @@
 
       <div class="stack">
 
-        <!-- StudentConnect -->
-        <article class="card card--lead" id="p-studentconnect" style="--i:0">
+        <!-- Jobspresso -->
+        <article class="card card--lead" id="p-jobspresso" style="--i:0">
           <div class="card__main">
             <p class="tag">AI automation, full-stack</p>
-            <h3 class="card__title">StudentConnect</h3>
+            <h3 class="card__title">Jobspresso</h3>
             <p class="card__lead">A job-discovery and resume-matching platform. It collects openings from company career sites, ranks them against your resume with a local ML model, and tracks applications in an authenticated web app.</p>
 
             <ul class="points" data-for="recruiter">
@@ -241,10 +241,10 @@
               <li>Python</li><li>Flask</li><li>SQLite</li><li>Sentence Transformers</li><li>GitHub Actions</li><li>PythonAnywhere</li>
             </ul>
             <div class="card__links">
-              <a class="btn btn--solid btn--sm" data-live="studentconnect" hidden target="_blank" rel="noopener">Live app<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
-              <a class="btn btn--line btn--sm" href="https://github.com/gaurav-chhajer/StudentConnect" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Source<span class="sr-only"> for StudentConnect on GitHub</span></a>
+              <a class="btn btn--solid btn--sm" data-live="jobspresso" hidden target="_blank" rel="noopener">Live app<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+              <a class="btn btn--line btn--sm" href="https://github.com/gaurav-chhajer/Jobspresso" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>Source<span class="sr-only"> for Jobspresso on GitHub</span></a>
             </div>
-            <p class="live-note" data-live-note="studentconnect" hidden>The live app asks you to sign in. The source documents the architecture, setup and tests.</p>
+            <p class="live-note" data-live-note="jobspresso" hidden>The live app asks you to sign in. The source documents the architecture, setup and tests.</p>
           </div>
           <div class="card__side">
             <div class="card__art dark" data-art="pipeline" role="img" aria-label="Diagram: job feeds from several career systems pass through a validation gate before reaching a ranked list of matches."></div>
@@ -407,7 +407,7 @@
         <article class="service">
           <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="6"/><path d="M24 5v8M24 35v8M5 24h8M35 24h8M11 11l5 5M32 32l5 5M37 11l-5 5M16 32l-5 5"/></svg>
           <h3>AI and LLM features</h3>
-          <p>LLM and embedding features: prompt design, output validation, semantic matching and scheduled workers. <a href="#p-studentconnect">See StudentConnect</a>.</p>
+          <p>LLM and embedding features: prompt design, output validation, semantic matching and scheduled workers. <a href="#p-jobspresso">See Jobspresso</a>.</p>
         </article>
         <article class="service">
           <svg class="svc-ic" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="6" y="10" width="36" height="28" rx="4"/><path d="M6 18h36M15 26l-4 4 4 4M33 26l4 4-4 4M27 24l-6 12"/></svg>

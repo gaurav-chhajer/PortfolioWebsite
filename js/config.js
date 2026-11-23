@@ -17,7 +17,7 @@ window.SITE_CONFIG = {
   formKey: "",
 
   live: {
-    studentconnect: "https://gauravchhajer.pythonanywhere.com/login",
+    jobspresso: "https://gauravchhajer.pythonanywhere.com/login",
     journal: "https://emotion-aware-journal-app.vercel.app/",
     translator: ""
   },
